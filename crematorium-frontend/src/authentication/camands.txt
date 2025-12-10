@@ -1,0 +1,31 @@
+
+
+138.199.148.16
+ssh root@138.199.148.16
+New password: XfwsgJV3fgnet747AwPx
+
+server app location
+/var/www/crematorium
+
+scp /path/to/local/file.zip username@remote_host:/path/to/destination/
+root@138.199.148.16:/var/www/crematorium/backend/
+
+
+
+scp /C:\xampp\htdocs\crematorium-booking/dist/file.zip root@138.199.148.16:/var/www/crematorium/frontend/
+
+
+
+sudo nano 
+mv for remove file or folder
+mkdir for create a folder
+
+pm2 restart index us in backend folder
+unzip for umzip folder and folder name
+
+ctrl x exit
+pm2 logs 
+ls for check folders
+.. cd back folder
+pm2 status
+ctrl O stand for save

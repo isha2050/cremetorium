@@ -1,0 +1,63 @@
+ 
+  // Date : 03-09-2025 🗓️
+1) remove validation for the release remark option. ✅
+2) Correct the spelling of shed. ✅
+3) Display user details to the admin. ✅
+4) Remove the address field. ✅
+5) Remove the View Slot button details. ✅
+6) Apply the different background color to all sheds (Shed 1, 2, 3...) ✅
+7) Show No Data message when no shed data is available. ✅
+8) Hide the booking ID. 
+9) Fix search functionality for admin login. ✅
+10) Display data for the last 5 days. ✅
+11) Add a popup for public view and display only the name and location. ✅ 
+
+
+  // Date : 04-09-2025 🗓️
+1) Resolved the release page refresh issue. ✅
+2) Ensure the API response sequence matches the slot view. ✅
+3) Fix the date picker issue and improve its design. ✅
+4) Design the category dropdown to match the booking page. ✅
+5) Design the crematorium management page. ✅
+6)Cremation type CRUD completed. ✅
+
+
+
+date : 30/09/2025
+1. only booked for todays and displyed next 5day slot
+ 
+
+
+
+ Pending Changes List 
+ 1. Dashboard - API Pending
+ 2. User Management - API Pending
+ 3. Crematorium Availability Dashboard - API Pending
+ 4. Report Part Pending As Per The Shared File.
+ 5. Drilldoen Report Part Also Pending.
+ 6. While booking, from the details we take from them, make sure that the fields of Age and Details of the companion person(सोबतची यक्ती)are not mandatory
+ 7. Remove The Validation Of Mobile Number.
+
+
+
+
+-- SELECT * FROM rel_slots_allocation where relative_name='Arvind Dede'
+-- delete from rel_slots_allocation where id=1
+-- update rel_slots_allocation 
+-- set relative_name='Arvind Dede'
+-- where id=2
+
+
+   date : 06/11/2025
+1. Implement filters on the dashboard - Pending
+2. Add filters to dashboard cards - Pending
+3. Design the user management edit interface - Pending
+4. Implement search functionality in user management - Pending
+5. Integrate the user list API - Pending
+6. Integrate the user edit API - Pending
+7. Pending user list API  - Pending
+8. Pending user edit API - Pending
+9. Implement Active/Inactive status in Cemetery Management - Pending
+10. Time zone issue 
+  
+
